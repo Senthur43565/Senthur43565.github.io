@@ -140,3 +140,11 @@ triplelift.com, 14885, RESELLER, 6c33edb13117fd86
 triplelift.com, 14885-EB, RESELLER, 6c33edb13117fd86
 inmobi.com, 12a9a79d60214a40a444a6103b81747c, RESELLER, 83e75a7ae333ca9d
 videoheroes.tv, 212439, RESELLER, 064bc410192443d8
+video.unrulymedia.com, 592728597, reseller
+flower-ads.com, fw0225, reseller
+xandr.com, 18033, reseller, f5ab79cb980f11d1
+triplelift.com, 14697, reseller, 6c33edb13117fd86
+dauup.com, 34249, reseller, 4daba13e2b0dfd92
+anyclip.com, 001te00000miqe3iac, reseller
+triplelift.com, 424, reseller, 6c33edb13117fd86
+plusoneads.com, startio, reseller
